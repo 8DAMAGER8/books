@@ -1,0 +1,17 @@
+{
+    "name": "books/catalog",
+    "description": "Book catalog on Yii 1.1",
+    "require": {
+        "php": ">=8.2",
+        "ext-curl": "*",
+        "ext-pdo": "*",
+        "ext-mbstring": "*",
+        "yiisoft/yii": "1.1.30"
+    },
+    "config": {
+        "audit": {
+            "abandoned": "report",
+            "block-insecure": false
+        }
+    }
+}

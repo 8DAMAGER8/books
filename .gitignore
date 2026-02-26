@@ -1,0 +1,7 @@
+/vendor/
+/protected/runtime/*
+!/protected/runtime/.gitkeep
+/assets/*
+!/assets/.gitkeep
+.DS_Store
+*.log
